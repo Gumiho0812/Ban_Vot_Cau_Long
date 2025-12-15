@@ -1,0 +1,138 @@
+[
+  {
+    "MA_VOT": "VOT003",
+    "TEN_VOT": "Yonex Astrox 77 Pro",
+    "GIA_BAN": 3720000,
+    "MO_TA_KT": "Thiên công tấn công, Steep Attack, Namd/Nanomesh Neo, Nặng đầu",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 15,
+      "NGUONG_CANH_BAO": 3,
+      "GIA_VON": 3200000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT002",
+    "TEN_VOT": "Yonex Nanoflare 800 Pro",
+    "GIA_BAN": 4769000,
+    "MO_TA_KT": "Thiên tốc độ, Khung mỏng nhẹ, ISOMETRIC, Phản tạt nhanh",
+    "PHONG_CACH_CHOI": "Phản tạt",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 12,
+      "NGUONG_CANH_BAO": 2,
+      "GIA_VON": 3800000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT004",
+    "TEN_VOT": "Yonex Arcsaber 11 Pro",
+    "GIA_BAN": 3910000,
+    "MO_TA_KT": "Công thủ toàn diện, Kiểm soát cao, Carbon, Nanometric",
+    "PHONG_CACH_CHOI": "Công thủ",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 10,
+      "NGUONG_CANH_BAO": 2,
+      "GIA_VON": 3000000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT005",
+    "TEN_VOT": "Yonex Astrox 99 Pro",
+    "GIA_BAN": 4140000,
+    "MO_TA_KT": "Thiên tấn công nặng, Nâng cấp Voltric, Rotational Generator System",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 9,
+      "NGUONG_CANH_BAO": 2,
+      "GIA_VON": 3300000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT006",
+    "TEN_VOT": "Yonex Astrox 100ZZ Kurenai",
+    "GIA_BAN": 4470000,
+    "MO_TA_KT": "Siêu phẩm tấn công, Công nghệ Namd, Đỏ Kurenai (New 2021)",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 7,
+      "NGUONG_CANH_BAO": 2,
+      "GIA_VON": 3500000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT007",
+    "TEN_VOT": "Yonex Astrox 88D Pro",
+    "GIA_BAN": 3789000,
+    "MO_TA_KT": "Tấn công cân bằng, Công nghệ NAMD, Khối lượng tối ưu",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 11,
+      "NGUONG_CANH_BAO": 2,
+      "GIA_VON": 2900000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT008",
+    "TEN_VOT": "Yonex Astrox 6",
+    "GIA_BAN": 1849000,
+    "MO_TA_KT": "Vợt tấn công giá rẻ, Lightweight, Thích hợp người mới",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 20,
+      "NGUONG_CANH_BAO": 5,
+      "GIA_VON": 1200000
+    },
+    "danh_gia": []
+  },
+  {
+    "MA_VOT": "VOT009",
+    "TEN_VOT": "Yonex Astrox 10 DG",
+    "GIA_BAN": 1940000,
+    "MO_TA_KT": "Vợt tấn công entry-level, Dễ sử dụng, Giá phải chăng",
+    "PHONG_CACH_CHOI": "Tấn công",
+    "hang_san_xuat": {
+      "MA_HANG": "H001",
+      "TEN_HANG": "Yonex"
+    },
+    "ton_kho": {
+      "SO_LUONG_TON": 18,
+      "NGUONG_CANH_BAO": 4,
+      "GIA_VON": 1300000
+    },
+    "danh_gia": []
+  }
+]

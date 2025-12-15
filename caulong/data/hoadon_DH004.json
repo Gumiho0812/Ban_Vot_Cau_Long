@@ -1,0 +1,22 @@
+{
+  "MA_DH": "DH004",
+  "NGAY_DAT": "2025-12-09",
+  "TONG_TIEN": 579000,
+  "TRANG_THAI_DH": "Đang giao",
+  "PHI_VAN_CHUYEN": 20000,
+  "khach_hang": {
+    "MA_KH": "KH001",
+    "HO_TEN": "Lê Minh Tuấn",
+    "SDT": "0903111222"
+  },
+  "nhan_vien_ban": {},
+  "san_pham_dat": [
+    {
+      "MA_VOT": "VOT0011",
+      "TEN_VOT": "Vợt cầu lông Yonex Arcsaber 1 Ability",
+      "SO_LUONG": 1,
+      "DON_GIA_BAN": 559000,
+      "THANH_TIEN": 559000
+    }
+  ]
+}

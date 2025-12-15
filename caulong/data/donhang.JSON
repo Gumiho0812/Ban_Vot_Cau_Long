@@ -1,0 +1,176 @@
+[
+  {
+    "MA_DH": "DH001",
+    "NGAY_DAT": "2025-11-20",
+    "TONG_TIEN": 5820000,
+    "TRANG_THAI_DH": "Đã giao",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH001",
+      "HO_TEN": "Lê Minh Tuấn",
+      "SDT": "0903111222"
+    },
+    "nhan_vien_ban": {
+      "MA_NV": "NV002",
+      "HO_TEN": "Lý Thúy Vân"
+    },
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT001",
+        "TEN_VOT": "Astrox 100 ZZ",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 5800000,
+        "THANH_TIEN": 5800000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH002",
+    "NGAY_DAT": "2025-11-25",
+    "TONG_TIEN": 4500000,
+    "TRANG_THAI_DH": "Đang giao",
+    "PHI_VAN_CHUYEN": 0,
+    "khach_hang": {
+      "MA_KH": "KH002",
+      "HO_TEN": "Phạm Thu Hà",
+      "SDT": "0919333444"
+    },
+    "nhan_vien_ban": {
+      "MA_NV": "NV002",
+      "HO_TEN": "Lý Thúy Vân"
+    },
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT003",
+        "TEN_VOT": "Auraspeed 90K",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 4500000,
+        "THANH_TIEN": 4500000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH003",
+    "NGAY_DAT": "2025-12-09",
+    "TONG_TIEN": 2689000,
+    "TRANG_THAI_DH": "Đang giao",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH001",
+      "HO_TEN": "Lê Minh Tuấn",
+      "SDT": "0903111222"
+    },
+    "nhan_vien_ban": {},
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT0006",
+        "TEN_VOT": "Vợt cầu lông Yonex Nanoflare 700 Tour",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 2669000,
+        "THANH_TIEN": 2669000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH004",
+    "NGAY_DAT": "2025-12-09",
+    "TONG_TIEN": 579000,
+    "TRANG_THAI_DH": "Đã hủy",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH001",
+      "HO_TEN": "Lê Minh Tuấn",
+      "SDT": "0903111222"
+    },
+    "nhan_vien_ban": {},
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT0011",
+        "TEN_VOT": "Vợt cầu lông Yonex Arcsaber 1 Ability",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 559000,
+        "THANH_TIEN": 559000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH005",
+    "NGAY_DAT": "2025-12-10",
+    "TONG_TIEN": 2989000,
+    "TRANG_THAI_DH": "Đang giao",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH002",
+      "HO_TEN": "Phạm Thu Hà",
+      "SDT": "0919333444"
+    },
+    "nhan_vien_ban": {},
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT0019",
+        "TEN_VOT": "Vợt Cầu Lông Yonex Astrox 88D Tour 2024",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 2969000,
+        "THANH_TIEN": 2969000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH006",
+    "NGAY_DAT": "2025-12-10",
+    "TONG_TIEN": 5748000,
+    "TRANG_THAI_DH": "Đang giao",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH001",
+      "HO_TEN": "Lê Minh Tuấn",
+      "SDT": "0903111222"
+    },
+    "nhan_vien_ban": {},
+    "san_pham_dat": [
+      {
+        "MA_VOT": "VOT0011",
+        "TEN_VOT": "Vợt cầu lông Yonex Arcsaber 1 Ability",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 559000,
+        "THANH_TIEN": 559000
+      },
+      {
+        "MA_VOT": "VOT0022",
+        "TEN_VOT": "Vợt cầu lông Yonex Astrox 100ZZ Kurenai",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 5169000,
+        "THANH_TIEN": 5169000
+      }
+    ]
+  },
+  {
+    "MA_DH": "DH007",
+    "NGAY_DAT": "2025-12-11",
+    "TONG_TIEN": 6249000,
+    "TRANG_THAI_DH": "Đã hủy",
+    "PHI_VAN_CHUYEN": 20000,
+    "khach_hang": {
+      "MA_KH": "KH002",
+      "HO_TEN": "Phạm Thu Hà",
+      "SDT": "0919333444"
+    },
+    "nhan_vien_ban": {},
+    "san_pham_dat": [
+      {
+        "MA_VOT": "LIN0043",
+        "TEN_VOT": "Vợt Cầu Lông Lining Bladex 800",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 4200000,
+        "THANH_TIEN": 4200000
+      },
+      {
+        "MA_VOT": "LIN0055",
+        "TEN_VOT": "Vợt Cầu Lông Lining Bladex Sonar",
+        "SO_LUONG": 1,
+        "DON_GIA_BAN": 2029000,
+        "THANH_TIEN": 2029000
+      }
+    ]
+  }
+]
